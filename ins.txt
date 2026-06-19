@@ -1,0 +1,21 @@
+Modify the script like to handle new config. The configurations is in the below json
+let thumbnails = [{
+    "quality" : 75,
+    "width": 300,
+    "height": 225,
+    "format": ["webp"]
+},{
+      "quality" : 75,
+      "width": 600,
+      "height": 450,
+      "format": ["webp"]
+  },{
+          "quality" : 75,
+          "width": 800,
+          "height": 600,
+          "format": ["webp"]
+      }]
+
+- The above is a sample json that will be saved in the thumbnail.json file
+- if 3 keys are provided then it will generate 3 images
+- If multiple formats are provided then it will generate images in all the formats

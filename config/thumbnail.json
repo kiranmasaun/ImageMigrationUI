@@ -1,0 +1,20 @@
+[
+  {
+    "quality": 75,
+    "width": 300,
+    "height": 225,
+    "format": ["webp"]
+  },
+  {
+    "quality": 75,
+    "width": 600,
+    "height": 450,
+    "format": ["webp"]
+  },
+  {
+    "quality": 75,
+    "width": 800,
+    "height": 600,
+    "format": ["webp"]
+  }
+]
